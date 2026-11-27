@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Kaufland Angebote",
+        "description": "Lege fest, welche Angebote der Kaufland-Übersichtsseite der Sensor bereitstellt.",
+        "data": {
+          "name": "Name",
+          "categories": "Kategorien",
+          "scan_interval": "Aktualisierungsintervall"
+        },
+        "data_description": {
+          "name": "Name des Sensors und des zugehörigen Geräts, zum Beispiel \"Kaufland Angebote\".",
+          "categories": "Leer lassen, um alle Kategorien der Seite zu übernehmen.",
+          "scan_interval": "Wie oft die Angebotsseite geladen wird, in Stunden."
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "Ein Eintrag mit diesem Namen existiert bereits."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Kaufland Angebote",
+        "description": "Kategorien und Aktualisierungsintervall anpassen.",
+        "data": {
+          "categories": "Kategorien",
+          "scan_interval": "Aktualisierungsintervall"
+        },
+        "data_description": {
+          "categories": "Leer lassen, um alle Kategorien der Seite zu übernehmen.",
+          "scan_interval": "Wie oft die Angebotsseite geladen wird, in Stunden."
+        }
+      }
+    }
+  }
+}

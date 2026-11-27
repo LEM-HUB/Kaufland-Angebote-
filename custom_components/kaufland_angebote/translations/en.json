@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Kaufland offers",
+        "description": "Choose which offers of the Kaufland overview page the sensor provides.",
+        "data": {
+          "name": "Name",
+          "categories": "Categories",
+          "scan_interval": "Update interval"
+        },
+        "data_description": {
+          "name": "Name of the sensor and its device, for example \"Kaufland Angebote\".",
+          "categories": "Leave empty to include every category of the page.",
+          "scan_interval": "How often the offers page is fetched, in hours."
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "An entry with this name already exists."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Kaufland offers",
+        "description": "Adjust the categories and the update interval.",
+        "data": {
+          "categories": "Categories",
+          "scan_interval": "Update interval"
+        },
+        "data_description": {
+          "categories": "Leave empty to include every category of the page.",
+          "scan_interval": "How often the offers page is fetched, in hours."
+        }
+      }
+    }
+  }
+}
