@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="custom_components/kaufland_angebote/brand/icon@2x.png" alt="Logo der Integration Kaufland Angebote" width="180">
+</p>
+
 # Kaufland Angebote für Home Assistant
 
 Inoffizielle Home-Assistant-Integration, die die aktuellen Angebote aus der
