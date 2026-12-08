@@ -13,6 +13,11 @@ Die Integration ist für aktuelle Home-Assistant-Versionen (2025.x / 2026.x)
 geschrieben: Einrichtung komplett über die Oberfläche, `DataUpdateCoordinator`,
 `runtime_data`, Geräte-Registry und Options-Flow.
 
+## Angebote der nächsten Woche
+
+Für die Angebote der darauffolgenden Woche gibt es eine eigene Erweiterung:
+[Kaufland Angebote – nächste Woche](https://github.com/LEM-HUB/Kaufland-Angebote-next-week).
+
 ## Installation
 
 ### Über HACS
