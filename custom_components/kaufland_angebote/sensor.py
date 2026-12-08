@@ -34,6 +34,11 @@ class KauflandOffersSensor(
     _attr_icon = "mdi:cart-percent"
     _attr_native_unit_of_measurement = "items"
 
+    #: The offer list is far larger than the recorder's 16 KiB limit for state
+    #: attributes. Keeping it out of the database avoids the recorder warning
+    #: and the database load; templates and cards still see the full attribute.
+    _unrecorded_attributes = frozenset({"discounts"})
+
     def __init__(
         self, coordinator: KauflandOffersCoordinator, entry: KauflandConfigEntry
     ) -> None:

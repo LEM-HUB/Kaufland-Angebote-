@@ -35,17 +35,15 @@ from .const import (
     DOMAIN,
     MAX_SCAN_INTERVAL_HOURS,
     MIN_SCAN_INTERVAL_HOURS,
+    normalize_categories,
 )
 
 
 def _category_options(labels: dict[str, str] | None = None) -> list[SelectOptionDict]:
-    """Return the category choices, including categories found on the page."""
-    merged = dict(CATEGORIES)
-    if labels:
-        merged.update(labels)
+    """Return the category choices; page headlines refine the known labels."""
     return [
-        SelectOptionDict(value=value, label=label)
-        for value, label in sorted(merged.items(), key=lambda item: item[1])
+        SelectOptionDict(value=value, label=(labels or {}).get(value) or label)
+        for value, label in CATEGORIES.items()
     ]
 
 
@@ -93,7 +91,9 @@ class KauflandOffersConfigFlow(ConfigFlow, domain=DOMAIN):
                 title=name,
                 data={
                     CONF_NAME: name,
-                    CONF_CATEGORIES: list(user_input[CONF_CATEGORIES]),
+                    CONF_CATEGORIES: normalize_categories(
+                        user_input[CONF_CATEGORIES]
+                    ),
                     CONF_SCAN_INTERVAL: user_input[CONF_SCAN_INTERVAL],
                 },
             )
@@ -130,7 +130,9 @@ class KauflandOffersOptionsFlow(OptionsFlow):
         if user_input is not None:
             return self.async_create_entry(
                 data={
-                    CONF_CATEGORIES: list(user_input[CONF_CATEGORIES]),
+                    CONF_CATEGORIES: normalize_categories(
+                        user_input[CONF_CATEGORIES]
+                    ),
                     CONF_SCAN_INTERVAL: user_input[CONF_SCAN_INTERVAL],
                 }
             )
@@ -140,7 +142,7 @@ class KauflandOffersOptionsFlow(OptionsFlow):
 
         schema = vol.Schema(
             _offer_settings(
-                list(config.get(CONF_CATEGORIES) or DEFAULT_CATEGORIES),
+                normalize_categories(config.get(CONF_CATEGORIES)),
                 float(config.get(CONF_SCAN_INTERVAL) or DEFAULT_SCAN_INTERVAL_HOURS),
                 _category_options(discovered),
             )

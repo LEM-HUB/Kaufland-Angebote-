@@ -15,13 +15,13 @@ from homeassistant.helpers.update_coordinator import DataUpdateCoordinator, Upda
 from .const import (
     CONF_CATEGORIES,
     CONF_SCAN_INTERVAL,
-    DEFAULT_CATEGORIES,
     DEFAULT_SCAN_INTERVAL_HOURS,
     DOMAIN,
     HEADERS,
     OFFERS_PARAMS,
     OFFERS_URL,
     REQUEST_TIMEOUT,
+    normalize_categories,
 )
 from .parser import KauflandOffersData, parse_offers
 
@@ -42,8 +42,8 @@ class KauflandOffersCoordinator(DataUpdateCoordinator[KauflandOffersData]):
 
     def __init__(self, hass: HomeAssistant, entry: ConfigEntry) -> None:
         config = _entry_config(entry)
-        self.categories: list[str] = list(
-            config.get(CONF_CATEGORIES) or DEFAULT_CATEGORIES  # type: ignore[arg-type]
+        self.categories: list[str] = normalize_categories(
+            config.get(CONF_CATEGORIES)
         )
         interval = config.get(CONF_SCAN_INTERVAL) or DEFAULT_SCAN_INTERVAL_HOURS
         super().__init__(

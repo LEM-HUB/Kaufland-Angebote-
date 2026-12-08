@@ -11,7 +11,7 @@
         },
         "data_description": {
           "name": "Name of the sensor and its device, for example \"Kaufland Angebote\".",
-          "categories": "Leave empty to include every category of the page.",
+          "categories": "Sections of the offers page; with nothing selected all thirteen regular categories are used.",
           "scan_interval": "How often the offers page is fetched, in hours."
         }
       }
@@ -30,7 +30,7 @@
           "scan_interval": "Update interval"
         },
         "data_description": {
-          "categories": "Leave empty to include every category of the page.",
+          "categories": "Sections of the offers page; with nothing selected all thirteen regular categories are used.",
           "scan_interval": "How often the offers page is fetched, in hours."
         }
       }

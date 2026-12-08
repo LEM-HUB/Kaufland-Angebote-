@@ -11,7 +11,7 @@
         },
         "data_description": {
           "name": "Name des Sensors und des zugehörigen Geräts, zum Beispiel \"Kaufland Angebote\".",
-          "categories": "Leer lassen, um alle Kategorien der Seite zu übernehmen.",
+          "categories": "Bereiche der Angebotsseite; ohne Auswahl werden alle dreizehn regulären Kategorien übernommen.",
           "scan_interval": "Wie oft die Angebotsseite geladen wird, in Stunden."
         }
       }
@@ -30,7 +30,7 @@
           "scan_interval": "Aktualisierungsintervall"
         },
         "data_description": {
-          "categories": "Leer lassen, um alle Kategorien der Seite zu übernehmen.",
+          "categories": "Bereiche der Angebotsseite; ohne Auswahl werden alle dreizehn regulären Kategorien übernommen.",
           "scan_interval": "Wie oft die Angebotsseite geladen wird, in Stunden."
         }
       }

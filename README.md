@@ -31,11 +31,33 @@ starten.
 | Feld | Bedeutung |
 | --- | --- |
 | Name | Name des Sensors/Geräts, z. B. `Kaufland Angebote` |
-| Kategorien | Bereiche der Angebotsseite (Standard: `Topartikel`). Mehrfachauswahl; leer = alle Kategorien |
+| Kategorien | Reguläre Hauptkategorien der Angebotsseite (Standard: alle dreizehn). Mehrfachauswahl; ohne Auswahl gelten ebenfalls alle dreizehn |
 | Aktualisierungsintervall | Abrufintervall in Stunden (1–24, Standard 3) |
 
 Über **Konfigurieren** an der Integration lassen sich Kategorien und Intervall
 jederzeit ändern; der Eintrag wird danach automatisch neu geladen.
+
+Wählbar sind nur die dreizehn regulären Hauptkategorien:
+
+* Obst, Gemüse, Pflanzen
+* Fleisch, Geflügel, Wurst
+* Fisch
+* Molkereiprodukte, Fette
+* Tiefkühlkost
+* Feinkost, Konserven
+* Grundnahrungsmittel
+* Kaffee, Tee, Süßwaren, Knabberartikel
+* Getränke, Spirituosen
+* Drogerie, Tiernahrung
+* Elektro, Büro, Medien
+* Heim, Haus
+* Bekleidung, Auto, Freizeit, Spiel
+
+Aktions- und Saisonbereiche (Topartikel, Knüller, Kaufland Card XTRA,
+Weihnachts- und Aktionsseiten) werden nicht mehr angeboten: Sie wechseln
+wöchentlich und blähen die Sensor-Attribute unnötig auf. Bereits gespeicherte
+Einträge mit solchen Bereichen fallen automatisch auf die dreizehn
+Hauptkategorien zurück.
 
 ## Sensor
 
@@ -63,7 +85,7 @@ Jeder Eintrag in `discounts`:
   base_price: 1 kg = 4.76
   picture_link: https://kaufland.media.schwarz/is/image/schwarz/00650002
   valid_until: '2026-11-28'
-  category: Topartikel
+  category: Molkereiprodukte, Fette
   valid_from: '2026-11-23'
   old_price: 2.99
   discount: -60
@@ -112,8 +134,13 @@ template:
 
 * Die Seite liefert die **bundesweiten** Angebote; filialgenaue Abweichungen
   sind auf dieser Übersicht nicht enthalten.
-* Die Seite ist ca. 3,7 MB groß und wird im Hintergrund geparst; das
+* Die Seite ist ca. 3 MB groß und wird im Hintergrund geparst; das
   Standardintervall von 3 Stunden ist ausreichend, Angebote wechseln wöchentlich.
+* `discounts` wird bewusst nicht in der Datenbank aufgezeichnet
+  (`_unrecorded_attributes`), weil die Liste die 16-KiB-Grenze für
+  State-Attribute überschreitet. Für Karten, Templates und Automationen steht
+  das Attribut weiterhin vollständig zur Verfügung; nur die History/Statistik
+  speichert es nicht.
 * Es werden keine Cookies, Logins oder Zugangsdaten benötigt.
 * Inoffizielle Integration: Ändert Kaufland den Seitenaufbau, kann der Sensor
   vorübergehend nicht verfügbar sein (Log: „keine Angebotsbereiche gefunden“).
