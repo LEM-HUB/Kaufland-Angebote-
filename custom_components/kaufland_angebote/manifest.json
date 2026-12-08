@@ -1,6 +1,7 @@
 {
   "domain": "kaufland_angebote",
   "name": "Kaufland Angebote",
+  "categories": ["shopping_groceries"],
   "codeowners": ["@LEM-HUB"],
   "config_flow": true,
   "documentation": "https://github.com/LEM-HUB/Kaufland-Angebote-",
