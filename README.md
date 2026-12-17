@@ -54,7 +54,7 @@ starten.
 | Name | Name des Sensors/Geräts, z. B. `Kaufland Angebote` |
 | Kategorien | Reguläre Hauptkategorien der Angebotsseite (Standard: alle dreizehn). Mehrfachauswahl; ohne Auswahl gelten ebenfalls alle dreizehn |
 | Aktualisierungsintervall | Abrufintervall in Stunden (1–24, Standard 3) |
-| Angebote der nächsten Woche | Schalter für den Sensor mit den bundesweiten Angeboten der kommenden Woche (Standard: an) |
+| Bundesweite Angebote der nächsten Woche | Schalter für den Sensor mit den bundesweiten Angeboten der kommenden Woche (Standard: an); regionale Angebote sind nicht enthalten |
 | Regionalcode (optional) | Regionalcode der Filiale, z. B. `KDZ1` |
 | Filialnummer (optional) | Filialnummer der Filiale, z. B. `1980` |
 
@@ -88,7 +88,11 @@ Hauptkategorien zurück.
 
 ### Regionale Filiale einrichten
 
-Regionalcode und Filialnummer stehen in der Prospekt-URL:
+So findest du Regionalcode und Filialnummer:
+
+1. [filiale.kaufland.de/prospekte.html?catalog=](https://filiale.kaufland.de/prospekte.html?catalog=) öffnen
+2. Oben rechts die eigene Filiale auswählen
+3. Einen Prospekt öffnen und die URL ansehen:
 
 ```text
 https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_1980_D51-P/view/flyer/page/1
@@ -261,7 +265,7 @@ standardmäßig deaktiviert und lädt den Prospekt sofort neu.
 
 * **Kategorien** – bundesweite Hauptkategorien
 * **Aktualisierungsintervall** – 1 bis 24 Stunden, Standard 3
-* **Angebote der nächsten Woche** – bundesweiten Nächste-Woche-Sensor ein- oder ausschalten
+* **Bundesweite Angebote der nächsten Woche** – Nächste-Woche-Sensor ein- oder ausschalten
 * **Regionalcode / Filialnummer** – Filiale einrichten, ändern oder entfernen
 * **Produktfilter** – Stichwörter für regionale Filter-Sensoren
 
