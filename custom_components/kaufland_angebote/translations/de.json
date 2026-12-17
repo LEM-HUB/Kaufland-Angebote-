@@ -3,18 +3,34 @@
     "step": {
       "user": {
         "title": "Kaufland Angebote",
-        "description": "Lege fest, welche Angebote der Kaufland-Übersichtsseite der Sensor bereitstellt.",
+        "description": "Lege fest, welche Angebote die Integration bereitstellt. Optional kommt der regionale Prospekt einer Kaufland-Filiale dazu.",
         "data": {
           "name": "Name",
           "categories": "Kategorien",
-          "scan_interval": "Aktualisierungsintervall"
+          "scan_interval": "Aktualisierungsintervall",
+          "next_week": "Angebote der nächsten Woche",
+          "region_code": "Regionalcode (optional)",
+          "store_number": "Filialnummer (optional)"
         },
         "data_description": {
           "name": "Name des Sensors und des zugehörigen Geräts, zum Beispiel \"Kaufland Angebote\".",
           "categories": "Bereiche der Angebotsseite; ohne Auswahl werden alle dreizehn regulären Kategorien übernommen.",
-          "scan_interval": "Wie oft die Angebotsseite geladen wird, in Stunden."
+          "scan_interval": "Wie oft die Angebotsseiten und der Prospekt geladen werden, in Stunden.",
+          "next_week": "Ergänzt einen Sensor mit den bundesweiten Angeboten der darauffolgenden Woche.",
+          "region_code": "Regionalcode deiner Filiale, zum Beispiel KDZ1. Er steht in der Prospekt-URL (DE_de_KDZ1_1980_D51). Leer lassen, um die regionalen Sensoren nicht einzurichten.",
+          "store_number": "Filialnummer deiner Filiale, zum Beispiel 1980. Bitte Regionalcode und Filialnummer beide ausfüllen oder beide leer lassen."
         }
       }
+    },
+    "error": {
+      "invalid_region": "Der Regionalcode ist ungültig. Beispiel: KDZ1.",
+      "invalid_store": "Die Filialnummer muss aus 1 bis 6 Ziffern bestehen.",
+      "store_not_found": "Diese Filialnummer wurde bei Kaufland nicht gefunden.",
+      "region_mismatch": "Der Regionalcode passt nicht zu dieser Filiale.",
+      "no_current_flyer": "Für die aktuelle Kalenderwoche wurde kein Prospekt gefunden.",
+      "cannot_connect": "Kaufland ist gerade nicht erreichbar. Bitte später erneut versuchen.",
+      "regional_incomplete": "Bitte Regionalcode und Filialnummer beide ausfüllen oder beide leer lassen.",
+      "unknown": "Unbekannter Fehler. Bitte die Logs prüfen."
     },
     "abort": {
       "already_configured": "Ein Eintrag mit diesem Namen existiert bereits."
@@ -24,14 +40,22 @@
     "step": {
       "init": {
         "title": "Kaufland Angebote",
-        "description": "Kategorien und Aktualisierungsintervall anpassen.",
+        "description": "Kategorien, Aktualisierungsintervall, nächste Woche und die regionale Filiale anpassen.",
         "data": {
           "categories": "Kategorien",
-          "scan_interval": "Aktualisierungsintervall"
+          "scan_interval": "Aktualisierungsintervall",
+          "next_week": "Angebote der nächsten Woche",
+          "region_code": "Regionalcode (optional)",
+          "store_number": "Filialnummer (optional)",
+          "product_filters": "Produktfilter (Stichwörter, z. B. Butter, Kaffee)"
         },
         "data_description": {
           "categories": "Bereiche der Angebotsseite; ohne Auswahl werden alle dreizehn regulären Kategorien übernommen.",
-          "scan_interval": "Wie oft die Angebotsseite geladen wird, in Stunden."
+          "scan_interval": "Wie oft die Angebotsseiten und der Prospekt geladen werden, in Stunden.",
+          "next_week": "Ergänzt einen Sensor mit den bundesweiten Angeboten der darauffolgenden Woche.",
+          "region_code": "Regionalcode deiner Filiale, zum Beispiel KDZ1. Leer lassen, um die regionalen Sensoren zu entfernen.",
+          "store_number": "Filialnummer deiner Filiale, zum Beispiel 1980. Bitte Regionalcode und Filialnummer beide ausfüllen oder beide leer lassen.",
+          "product_filters": "Je Stichwort zeigt ein eigener Sensor das beste passende Angebot des aktuellen regionalen Prospekts."
         }
       }
     }

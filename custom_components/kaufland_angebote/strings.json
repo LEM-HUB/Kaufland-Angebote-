@@ -3,18 +3,34 @@
     "step": {
       "user": {
         "title": "Kaufland offers",
-        "description": "Choose which offers of the Kaufland overview page the sensor provides.",
+        "description": "Choose which offers the integration provides. Optionally add the regional leaflet of one Kaufland store.",
         "data": {
           "name": "Name",
           "categories": "Categories",
-          "scan_interval": "Update interval"
+          "scan_interval": "Update interval",
+          "next_week": "Next week's offers",
+          "region_code": "Regional code (optional)",
+          "store_number": "Store number (optional)"
         },
         "data_description": {
           "name": "Name of the sensor and its device, for example \"Kaufland Angebote\".",
           "categories": "Sections of the offers page; with nothing selected all thirteen regular categories are used.",
-          "scan_interval": "How often the offers page is fetched, in hours."
+          "scan_interval": "How often the offers pages and the leaflet are fetched, in hours.",
+          "next_week": "Adds a sensor with the national offers of the upcoming week.",
+          "region_code": "Regional code of your store, for example KDZ1. It is part of the leaflet URL (DE_de_KDZ1_1980_D51). Leave empty to skip the regional sensors.",
+          "store_number": "Store number of your store, for example 1980. Enter both regional code and store number, or leave both empty."
         }
       }
+    },
+    "error": {
+      "invalid_region": "The regional code is invalid. Example: KDZ1.",
+      "invalid_store": "The store number must contain 1 to 6 digits.",
+      "store_not_found": "This store number was not found at Kaufland.",
+      "region_mismatch": "The regional code does not match this store.",
+      "no_current_flyer": "No leaflet was found for the current calendar week.",
+      "cannot_connect": "Kaufland cannot be reached right now. Please try again later.",
+      "regional_incomplete": "Enter both regional code and store number, or leave both empty.",
+      "unknown": "Unknown error. Please check the logs."
     },
     "abort": {
       "already_configured": "An entry with this name already exists."
@@ -24,14 +40,22 @@
     "step": {
       "init": {
         "title": "Kaufland offers",
-        "description": "Adjust the categories and the update interval.",
+        "description": "Adjust categories, update interval, next week's offers and the regional store.",
         "data": {
           "categories": "Categories",
-          "scan_interval": "Update interval"
+          "scan_interval": "Update interval",
+          "next_week": "Next week's offers",
+          "region_code": "Regional code (optional)",
+          "store_number": "Store number (optional)",
+          "product_filters": "Product filters (keywords, e.g. Butter, Kaffee)"
         },
         "data_description": {
           "categories": "Sections of the offers page; with nothing selected all thirteen regular categories are used.",
-          "scan_interval": "How often the offers page is fetched, in hours."
+          "scan_interval": "How often the offers pages and the leaflet are fetched, in hours.",
+          "next_week": "Adds a sensor with the national offers of the upcoming week.",
+          "region_code": "Regional code of your store, for example KDZ1. Leave empty to skip the regional sensors.",
+          "store_number": "Store number of your store, for example 1980. Enter both regional code and store number, or leave both empty.",
+          "product_filters": "One sensor per keyword shows the best matching offer of the current regional leaflet."
         }
       }
     }
