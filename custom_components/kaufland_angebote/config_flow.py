@@ -42,6 +42,7 @@ from .const import (
     DEFAULT_NAME,
     DEFAULT_SCAN_INTERVAL_HOURS,
     DOMAIN,
+    LEAFLETS_PAGE_URL,
     MAX_SCAN_INTERVAL_HOURS,
     MIN_SCAN_INTERVAL_HOURS,
     normalize_categories,
@@ -235,7 +236,10 @@ class KauflandOffersConfigFlow(ConfigFlow, domain=DOMAIN):
             }
         )
         return self.async_show_form(
-            step_id="user", data_schema=schema, errors=errors
+            step_id="user",
+            data_schema=schema,
+            errors=errors,
+            description_placeholders={"leaflets_url": LEAFLETS_PAGE_URL},
         )
 
     @staticmethod
@@ -343,5 +347,8 @@ class KauflandOffersOptionsFlow(OptionsFlow):
             )
         )
         return self.async_show_form(
-            step_id="init", data_schema=schema, errors=errors
+            step_id="init",
+            data_schema=schema,
+            errors=errors,
+            description_placeholders={"leaflets_url": LEAFLETS_PAGE_URL},
         )

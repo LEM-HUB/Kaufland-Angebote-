@@ -31,6 +31,8 @@ STORE_PAGE_URL = (
     "https://filiale.kaufland.de/service/filiale.storeName=DE{store_number}.html"
 )
 OFFERS_OVERVIEW_URL = OFFERS_URL
+#: Public leaflets page used in the config flow help text.
+LEAFLETS_PAGE_URL = "https://filiale.kaufland.de/prospekte.html?catalog="
 
 CONF_CATEGORIES = "categories"
 CONF_NAME = "name"

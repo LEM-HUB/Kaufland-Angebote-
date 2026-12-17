@@ -17,8 +17,8 @@
           "categories": "Sections of the offers page; with nothing selected all thirteen regular categories are used.",
           "scan_interval": "How often the offers pages and the leaflet are fetched, in hours.",
           "next_week": "Adds a sensor with the national (Germany-wide) offers of the upcoming week. Regional offers of a store are not included.",
-          "region_code": "Regional code of your store, for example KDZ1. Where to find it: open [filiale.kaufland.de/prospekte.html?catalog=](https://filiale.kaufland.de/prospekte.html?catalog=), change the store at the top right and read the code from the leaflet URL (DE_de_KDZ1_1980_D51-P -> KDZ1). Leave both fields empty to skip the regional sensors.",
-          "store_number": "Store number of your store, for example 1980. Where to find it: open [filiale.kaufland.de/prospekte.html?catalog=](https://filiale.kaufland.de/prospekte.html?catalog=), change the store at the top right and read the number from the leaflet URL (DE_de_KDZ1_1980_D51-P -> 1980). Enter both regional code and store number, or leave both empty."
+          "region_code": "Regional code of your store, for example KDZ1. Where to find it: open [filiale.kaufland.de/prospekte.html?catalog=]({leaflets_url}), change the store at the top right and read the code from the leaflet URL (DE_de_KDZ1_1980_D51-P -> KDZ1). Leave both fields empty to skip the regional sensors.",
+          "store_number": "Store number of your store, for example 1980. Where to find it: open [filiale.kaufland.de/prospekte.html?catalog=]({leaflets_url}), change the store at the top right and read the number from the leaflet URL (DE_de_KDZ1_1980_D51-P -> 1980). Enter both regional code and store number, or leave both empty."
         }
       }
     },
@@ -53,8 +53,8 @@
           "categories": "Sections of the offers page; with nothing selected all thirteen regular categories are used.",
           "scan_interval": "How often the offers pages and the leaflet are fetched, in hours.",
           "next_week": "Adds a sensor with the national (Germany-wide) offers of the upcoming week. Regional offers of a store are not included.",
-          "region_code": "Regional code of your store, for example KDZ1. Where to find it: open [filiale.kaufland.de/prospekte.html?catalog=](https://filiale.kaufland.de/prospekte.html?catalog=), change the store at the top right and read the code from the leaflet URL (DE_de_KDZ1_1980_D51-P -> KDZ1). Leave both fields empty to remove the regional sensors.",
-          "store_number": "Store number of your store, for example 1980. Where to find it: open [filiale.kaufland.de/prospekte.html?catalog=](https://filiale.kaufland.de/prospekte.html?catalog=), change the store at the top right and read the number from the leaflet URL (DE_de_KDZ1_1980_D51-P -> 1980). Enter both regional code and store number, or leave both empty.",
+          "region_code": "Regional code of your store, for example KDZ1. Where to find it: open [filiale.kaufland.de/prospekte.html?catalog=]({leaflets_url}), change the store at the top right and read the code from the leaflet URL (DE_de_KDZ1_1980_D51-P -> KDZ1). Leave both fields empty to remove the regional sensors.",
+          "store_number": "Store number of your store, for example 1980. Where to find it: open [filiale.kaufland.de/prospekte.html?catalog=]({leaflets_url}), change the store at the top right and read the number from the leaflet URL (DE_de_KDZ1_1980_D51-P -> 1980). Enter both regional code and store number, or leave both empty.",
           "product_filters": "One sensor per keyword shows the best matching offer of the current regional leaflet."
         }
       }

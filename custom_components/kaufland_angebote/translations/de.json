@@ -17,8 +17,8 @@
           "categories": "Bereiche der Angebotsseite; ohne Auswahl werden alle dreizehn regulären Kategorien übernommen.",
           "scan_interval": "Wie oft die Angebotsseiten und der Prospekt geladen werden, in Stunden.",
           "next_week": "Ergänzt einen Sensor mit den **bundesweiten** Angeboten der darauffolgenden Woche. Regionale Angebote einer Filiale sind nicht enthalten.",
-          "region_code": "Regionalcode deiner Filiale, zum Beispiel KDZ1. So findest du ihn: Öffne [filiale.kaufland.de/prospekte.html?catalog=](https://filiale.kaufland.de/prospekte.html?catalog=), stelle **oben rechts** deine Filiale ein und lies den Code aus der Prospekt-URL (DE_de_KDZ1_1980_D51-P → KDZ1). Beide Felder leer lassen, um keine regionalen Sensoren einzurichten.",
-          "store_number": "Filialnummer deiner Filiale, zum Beispiel 1980. So findest du sie: Öffne [filiale.kaufland.de/prospekte.html?catalog=](https://filiale.kaufland.de/prospekte.html?catalog=), stelle **oben rechts** deine Filiale ein und lies die Nummer aus der Prospekt-URL (DE_de_KDZ1_1980_D51-P → 1980). Regionalcode und Filialnummer beide ausfüllen oder beide leer lassen."
+          "region_code": "Regionalcode deiner Filiale, zum Beispiel KDZ1. So findest du ihn: Öffne [filiale.kaufland.de/prospekte.html?catalog=]({leaflets_url}), stelle **oben rechts** deine Filiale ein und lies den Code aus der Prospekt-URL (DE_de_KDZ1_1980_D51-P → KDZ1). Beide Felder leer lassen, um keine regionalen Sensoren einzurichten.",
+          "store_number": "Filialnummer deiner Filiale, zum Beispiel 1980. So findest du sie: Öffne [filiale.kaufland.de/prospekte.html?catalog=]({leaflets_url}), stelle **oben rechts** deine Filiale ein und lies die Nummer aus der Prospekt-URL (DE_de_KDZ1_1980_D51-P → 1980). Regionalcode und Filialnummer beide ausfüllen oder beide leer lassen."
         }
       }
     },
@@ -53,8 +53,8 @@
           "categories": "Bereiche der Angebotsseite; ohne Auswahl werden alle dreizehn regulären Kategorien übernommen.",
           "scan_interval": "Wie oft die Angebotsseiten und der Prospekt geladen werden, in Stunden.",
           "next_week": "Ergänzt einen Sensor mit den **bundesweiten** Angeboten der darauffolgenden Woche. Regionale Angebote einer Filiale sind nicht enthalten.",
-          "region_code": "Regionalcode deiner Filiale, zum Beispiel KDZ1. So findest du ihn: Öffne [filiale.kaufland.de/prospekte.html?catalog=](https://filiale.kaufland.de/prospekte.html?catalog=), stelle **oben rechts** deine Filiale ein und lies den Code aus der Prospekt-URL (DE_de_KDZ1_1980_D51-P → KDZ1). Beide Felder leer lassen, um die regionalen Sensoren zu entfernen.",
-          "store_number": "Filialnummer deiner Filiale, zum Beispiel 1980. So findest du sie: Öffne [filiale.kaufland.de/prospekte.html?catalog=](https://filiale.kaufland.de/prospekte.html?catalog=), stelle **oben rechts** deine Filiale ein und lies die Nummer aus der Prospekt-URL (DE_de_KDZ1_1980_D51-P → 1980). Bitte Regionalcode und Filialnummer beide ausfüllen oder beide leer lassen.",
+          "region_code": "Regionalcode deiner Filiale, zum Beispiel KDZ1. So findest du ihn: Öffne [filiale.kaufland.de/prospekte.html?catalog=]({leaflets_url}), stelle **oben rechts** deine Filiale ein und lies den Code aus der Prospekt-URL (DE_de_KDZ1_1980_D51-P → KDZ1). Beide Felder leer lassen, um die regionalen Sensoren zu entfernen.",
+          "store_number": "Filialnummer deiner Filiale, zum Beispiel 1980. So findest du sie: Öffne [filiale.kaufland.de/prospekte.html?catalog=]({leaflets_url}), stelle **oben rechts** deine Filiale ein und lies die Nummer aus der Prospekt-URL (DE_de_KDZ1_1980_D51-P → 1980). Bitte Regionalcode und Filialnummer beide ausfüllen oder beide leer lassen.",
           "product_filters": "Je Stichwort zeigt ein eigener Sensor das beste passende Angebot des aktuellen regionalen Prospekts."
         }
       }
